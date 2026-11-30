@@ -4,4 +4,4 @@ from .models import Emprestimo
 class EmprestimoSerializer(serializers.ModelSerializer):
     class Meta:
         model = Emprestimo
-        fields = ['id', 'nome', 'tipo']
+        fields = ['data_emprestimo', 'data_devolucao', 'status', 'leitor', 'livro']
