@@ -1,0 +1,51 @@
+[
+{
+  "model": "livros.livro",
+  "pk": 1,
+  "fields": {
+    "titulo": "teste",
+    "autor": "testinho",
+    "genero": "genero de teste",
+    "ano_publicacao": "2026-11-30T23:11:56.131Z"
+  }
+},
+{
+  "model": "emprestimos.emprestimo",
+  "pk": 1,
+  "fields": {
+    "data_emprestimo": "2026-11-30",
+    "data_devolucao": "2026-12-01",
+    "status": "DEVOLVIDO",
+    "leitor": 1,
+    "livro": 1
+  }
+},
+{
+  "model": "leitores.leitor",
+  "pk": 1,
+  "fields": {
+    "nome": "Pedro",
+    "email": "abc@gmail.com",
+    "senha": "50",
+    "data_cadastro": "2026-11-30T23:12:27.594Z"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$tOSZ1sRJXTqqGOP4pJsB32$xcXPhrKzMoVaNJPlMBOPB2VbQOL1ECvN25hFcwGMUtM=",
+    "last_login": "2026-11-30T22:53:10.917Z",
+    "is_superuser": true,
+    "username": "Pedro",
+    "first_name": "",
+    "last_name": "",
+    "email": "leirozpedro26@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-30T22:51:53.871Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
