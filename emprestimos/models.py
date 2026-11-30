@@ -17,4 +17,4 @@ class Emprestimo(models.Model):
     livro = models.ForeignKey(Livro, on_delete=models.CASCADE)
     
     def __str__(self):
-        return f"{self.descricao} - {self.valor}"
+        return f"{self.status} - {self.livro}"

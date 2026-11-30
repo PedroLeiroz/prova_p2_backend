@@ -4,5 +4,6 @@ from .models import Leitor
 class LeitorSerializer(serializers.ModelSerializer):
     class Meta:
         model = Leitor
-        fields = ['nome', 'email', 'data_cadastro']
-        exclude = ['senha']
+        fields = ['id', 'nome', 'email', 'senha', 'data_cadastro']
+        extra_kwargs = {
+        'senha': {'write_only': True},}
